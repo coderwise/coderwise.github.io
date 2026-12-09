@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MilesOn — unlimited car trip meters for charge, service and tire intervals</title>
+<meta name="description" content="MilesOn gives you as many named trip meters as you need, reset on their own schedule, with hands-free recording, Android Auto and CarPlay, and optional OBD2 precision. Free on Google Play and the App Store.">
+<link rel="canonical" href="https://coderwise.com/mileson/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coderwise">
+<meta property="og:url" content="https://coderwise.com/mileson/">
+<meta property="og:title" content="MilesOn — Car trip meters that track themselves">
+<meta property="og:description" content="Unlimited resettable trip meters for charge, service and tire intervals. Android Auto, CarPlay and optional OBD2.">
+<meta property="og:image" content="https://coderwise.com/mileson/img/meters.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "MilesOn",
+  "url": "https://coderwise.com/mileson/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android, iOS",
+  "description": "Unlimited resettable car trip meters for charge, service and tire intervals, with Android Auto, CarPlay and optional OBD2 precision.",
+  "image": "https://coderwise.com/mileson/img/icon.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Coderwise Inc.",
+    "url": "https://coderwise.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "sameAs": [
+    "https://play.google.com/store/apps/details?id=com.coderwise.mileson",
+    "https://apps.apple.com/app/id6796560814"
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1d21;
+    --muted: #5c6470;
+    --card: #f5f6f8;
+    --border: #e3e6ea;
+    --accent: #0a66c2;
+    --accent-fg: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101317;
+      --fg: #e8eaed;
+      --muted: #9aa3ad;
+      --card: #1a1f25;
+      --border: #2a3138;
+      --accent: #4d9fec;
+      --accent-fg: #0d1117;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 72px 0 56px; }
+  .logo {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 40px;
+  }
+  .logo span { color: var(--accent); }
+  h1 {
+    font-size: clamp(1.9rem, 5vw, 2.8rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    max-width: 640px;
+  }
+  .tagline {
+    margin-top: 16px;
+    font-size: 1.1rem;
+    color: var(--muted);
+    max-width: 560px;
+  }
+  section { padding: 40px 0; }
+  h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 20px;
+  }
+  .apps {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 16px;
+  }
+  .app {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .app h3 { font-size: 1.05rem; font-weight: 650; }
+  .app p { font-size: 0.92rem; color: var(--muted); flex: 1; }
+  .app .links { margin-top: 8px; font-size: 0.9rem; }
+  .app .links a { color: var(--accent); text-decoration: none; font-weight: 550; }
+  .app .links a:hover { text-decoration: underline; }
+  .badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 1px 10px;
+    margin-top: 8px;
+    width: fit-content;
+  }
+  .about p { color: var(--muted); max-width: 640px; }
+  .about p + p { margin-top: 12px; }
+  ul.plain { list-style: none; }
+  ul.plain li { margin-bottom: 6px; }
+  ul.plain a { color: var(--accent); text-decoration: none; }
+  ul.plain a:hover { text-decoration: underline; }
+  .contact a { color: var(--accent); text-decoration: none; }
+  .contact a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 48px;
+    padding: 28px 0 40px;
+    border-top: 1px solid var(--border);
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+  .back { font-size:.9rem; margin-bottom:24px; }
+  .back a { color: var(--accent); text-decoration:none; }
+  .hero { display:flex; gap:20px; align-items:center; }
+  .hero img { width:96px; height:96px; border-radius:22px; }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+  .cta a { background:var(--accent); color:var(--accent-fg); text-decoration:none; font-weight:600; padding:10px 18px; border-radius:10px; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px; }
+  .shots img { width:100%; height:auto; border-radius:14px; border:1px solid var(--border); }
+  ul.feat { list-style:none; }
+  ul.feat li { margin-bottom:10px; color:var(--muted); }
+  ul.feat strong { color:var(--fg); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"><a href="/" style="color:inherit;text-decoration:none">coder<span>wise</span></a></div>
+    <div class="hero">
+      <img src="img/icon.png" alt="MilesOn app icon" width="96" height="96">
+      <div>
+        <h1>MilesOn</h1>
+        <p class="tagline">Car trip meters that track themselves.</p>
+      </div>
+    </div>
+    <div class="cta">
+      <a href="https://apps.apple.com/app/id6796560814">Download on the App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=com.coderwise.mileson">Get it on Google Play</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="shots">
+      <img src="img/meters.jpg" alt="MilesOn list of trip meters" loading="lazy">
+      <img src="img/detail.jpg" alt="MilesOn meter detail with history" loading="lazy">
+      <img src="img/new.jpg" alt="MilesOn creating a new meter" loading="lazy">
+      <img src="img/dark.jpg" alt="MilesOn in dark mode" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>What you get</h2>
+    <ul class="feat">
+      <li><strong>Meters that match your intervals.</strong> Since last charge, since last service, this tire set: create a meter for each and reset them independently, instead of juggling one trip odometer.</li>
+      <li><strong>Hands-free recording.</strong> Pair with your car’s Bluetooth once. Recording starts when you get in and stops when you leave.</li>
+      <li><strong>On the car screen.</strong> Your meters appear on Android Auto and CarPlay, so you can read them without touching your phone.</li>
+      <li><strong>History worth looking back at.</strong> Every interval a meter has been through is kept: see how far the last tire set went, or how much you drove between services.</li>
+      <li><strong>Precision, an optional one-time upgrade.</strong> Plug in an OBD2 Bluetooth dongle to read the car’s real odometer instead of a GPS estimate. Pairing and the connection test are free, so you can check your car answers first.</li>
+    </ul>
+  </section>
+
+  <section class="about">
+    <h2>Private by design</h2>
+    <p>No account and no sign-in. Your meters and trips are stored on your device. Read the <a style="color:var(--accent);text-decoration:none" href="https://coderwise.com/policy/mileson-privacy-policy.html">privacy policy</a>.</p>
+  </section>
+
+  <section class="about">
+    <h2>Built with Kotlin Multiplatform</h2>
+    <p>MilesOn is one Kotlin codebase on Android and iOS, built by <a style="color:var(--accent);text-decoration:none" href="/">Coderwise</a>. Want the same for your app? See our <a style="color:var(--accent);text-decoration:none" href="/#consulting">KMP consulting</a>.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Questions or feedback: <a href="mailto:help@coderwise.com">help@coderwise.com</a></p>
+  </section>
+
+  <footer>© 2026 Coderwise Inc. · Canada</footer>
+</div>
+<script src="/beacon.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CardsOn — a personal almanac for the reference data you never memorize</title>
+<meta name="description" content="CardsOn keeps the personal reference data you look up but never memorize, such as plates, policy numbers and member IDs, one tap away. Stored on your device, no account. Free on Google Play.">
+<link rel="canonical" href="https://coderwise.com/cardson/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coderwise">
+<meta property="og:url" content="https://coderwise.com/cardson/">
+<meta property="og:title" content="CardsOn — Your IDs, plates and policy numbers, found in three seconds">
+<meta property="og:description" content="IDs, plates and policy numbers, organized and found in three seconds. Stored on your device. Free on Android.">
+<meta property="og:image" content="https://coderwise.com/cardson/img/browse.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "CardsOn",
+  "url": "https://coderwise.com/cardson/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android",
+  "description": "A personal almanac for the reference data you look up but never memorize, stored on your device.",
+  "image": "https://coderwise.com/cardson/img/icon.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Coderwise Inc.",
+    "url": "https://coderwise.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "sameAs": [
+    "https://play.google.com/store/apps/details?id=com.coderwise.cards"
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1d21;
+    --muted: #5c6470;
+    --card: #f5f6f8;
+    --border: #e3e6ea;
+    --accent: #0a66c2;
+    --accent-fg: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101317;
+      --fg: #e8eaed;
+      --muted: #9aa3ad;
+      --card: #1a1f25;
+      --border: #2a3138;
+      --accent: #4d9fec;
+      --accent-fg: #0d1117;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 72px 0 56px; }
+  .logo {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 40px;
+  }
+  .logo span { color: var(--accent); }
+  h1 {
+    font-size: clamp(1.9rem, 5vw, 2.8rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    max-width: 640px;
+  }
+  .tagline {
+    margin-top: 16px;
+    font-size: 1.1rem;
+    color: var(--muted);
+    max-width: 560px;
+  }
+  section { padding: 40px 0; }
+  h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 20px;
+  }
+  .apps {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 16px;
+  }
+  .app {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .app h3 { font-size: 1.05rem; font-weight: 650; }
+  .app p { font-size: 0.92rem; color: var(--muted); flex: 1; }
+  .app .links { margin-top: 8px; font-size: 0.9rem; }
+  .app .links a { color: var(--accent); text-decoration: none; font-weight: 550; }
+  .app .links a:hover { text-decoration: underline; }
+  .badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 1px 10px;
+    margin-top: 8px;
+    width: fit-content;
+  }
+  .about p { color: var(--muted); max-width: 640px; }
+  .about p + p { margin-top: 12px; }
+  ul.plain { list-style: none; }
+  ul.plain li { margin-bottom: 6px; }
+  ul.plain a { color: var(--accent); text-decoration: none; }
+  ul.plain a:hover { text-decoration: underline; }
+  .contact a { color: var(--accent); text-decoration: none; }
+  .contact a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 48px;
+    padding: 28px 0 40px;
+    border-top: 1px solid var(--border);
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+  .back { font-size:.9rem; margin-bottom:24px; }
+  .back a { color: var(--accent); text-decoration:none; }
+  .hero { display:flex; gap:20px; align-items:center; }
+  .hero img { width:96px; height:96px; border-radius:22px; }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+  .cta a { background:var(--accent); color:var(--accent-fg); text-decoration:none; font-weight:600; padding:10px 18px; border-radius:10px; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px; }
+  .shots img { width:100%; height:auto; border-radius:14px; border:1px solid var(--border); }
+  ul.feat { list-style:none; }
+  ul.feat li { margin-bottom:10px; color:var(--muted); }
+  ul.feat strong { color:var(--fg); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"><a href="/" style="color:inherit;text-decoration:none">coder<span>wise</span></a></div>
+    <div class="hero">
+      <img src="img/icon.png" alt="CardsOn app icon" width="96" height="96">
+      <div>
+        <h1>CardsOn</h1>
+        <p class="tagline">Your IDs, plates and policy numbers, found in three seconds.</p>
+      </div>
+    </div>
+    <div class="cta">
+      <a href="https://play.google.com/store/apps/details?id=com.coderwise.cards">Get it on Google Play</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="shots">
+      <img src="img/browse.jpg" alt="CardsOn card browser" loading="lazy">
+      <img src="img/search.jpg" alt="CardsOn search results" loading="lazy">
+      <img src="img/templates.jpg" alt="CardsOn card templates" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>What you get</h2>
+    <ul class="feat">
+      <li><strong>Find it fast.</strong> A search-first home screen gets you to the exact field in about three seconds.</li>
+      <li><strong>One-tap copy.</strong> Every field copies with a single tap, with no more pinch-zooming a photo of your insurance card.</li>
+      <li><strong>Glanceable cards.</strong> Each card has its own icon and color, so you spot the right one at a glance.</li>
+      <li><strong>Structure without the chore.</strong> Templates for people, vehicles, policies, memberships, financial accounts and documents seed the right fields; add your own any time.</li>
+      <li><strong>Mask sensitive fields.</strong> Hide sensitive fields and reveal them only when you need them.</li>
+    </ul>
+  </section>
+
+  <section class="about">
+    <h2>Private by design</h2>
+    <p>Your data lives on your device. No account is required to get started. Read the <a style="color:var(--accent);text-decoration:none" href="https://coderwise.com/policy/cardson-privacy-policy.html">privacy policy</a>.</p>
+  </section>
+
+  <section class="about">
+    <h2>Built with Kotlin Multiplatform</h2>
+    <p>CardsOn is one Kotlin codebase, built by <a style="color:var(--accent);text-decoration:none" href="/">Coderwise</a>. Want the same for your app? See our <a style="color:var(--accent);text-decoration:none" href="/#consulting">KMP consulting</a>.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Questions or feedback: <a href="mailto:help@coderwise.com">help@coderwise.com</a></p>
+  </section>
+
+  <footer>© 2026 Coderwise Inc. · Canada</footer>
+</div>
+<script src="/beacon.js" defer></script>
+</body>
+</html>
