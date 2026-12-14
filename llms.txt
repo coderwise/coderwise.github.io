@@ -7,7 +7,8 @@ The consulting work is done hands-on by the people the client talks to, not hand
 ## Consulting services
 
 - [KMP readiness assessment](https://coderwise.com/#consulting): a short, fixed-price review of an existing Android and iOS app. It covers what can move to a shared Kotlin core, what should stay native, and the cost and risk. The result is a go/no-go decision and a migration plan. Typically 1–2 weeks.
-- [Migration and product delivery](https://coderwise.com/#consulting): fixed-scope, incremental delivery. Business logic, networking and storage move into shared Kotlin modules; the UI stays native or moves to Compose Multiplatform where it fits; each step ships to production. New multiplatform products can also be built from scratch. Typically 3–6 months.
+- [Incremental KMP migration](https://coderwise.com/#consulting): fixed-scope, incremental delivery. Business logic, networking and storage move into shared Kotlin modules; the UI stays native or moves to Compose Multiplatform where it fits; each step ships to production. Typically 3–6 months.
+- [From zero to product](https://coderwise.com/#consulting): idea to App Store and Google Play. MVP scoping, architecture, and one Kotlin Multiplatform app for Android and iOS built and launched. The client owns the code; their team takes over or we keep shipping together. Typically 2–4 months to launch.
 - [Fractional KMP architect](https://coderwise.com/#consulting): ongoing design authority and code review covering architecture and module boundaries, build and CI setup, and mentoring engineers new to Kotlin Multiplatform. A couple of days a week.
 
 ## Evidence
